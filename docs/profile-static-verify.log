@@ -1,0 +1,54 @@
+# Command: python3 scripts/validate_sesame_profile_static.py \
+#   profiles/5.10.246-android12-9-00032-gc8d19ae79d9f-ab15925918.conf \
+#   --kallsyms <ota>/kallsyms.txt --image <ota>/Image.decompressed
+# Inputs: official V2333 OTA PD2327F_EX_A_16.2.15.0.W20.V000L1
+#   kallsyms.txt SHA-256       862c76fc4b5d83a184cadfbcf64529e374deafa6ea66da8e76717cb95479a9b7
+#   Image.decompressed SHA256 ed231ddc2a0bb57cae8e24b4ef7303a11cb84f05955418966d52007bc26d23d0
+# Profile SHA-256: 527999db4df5b8e570c25c1de5ff02c48ad7fbfec598b49f8b7052d5590d741c
+PASS schema_version==4 :: 4
+PASS release matches target :: 5.10.246-android12-9-00032-gc8d19ae79d9f-ab15925918
+PASS image_base expected :: 0xffffffc008000000
+PASS task_alloc_size in 512..16384 :: 4736
+PASS cred.request_size in 16..1024 :: 168
+PASS cred.alloc_size >= request and <=1024 :: (168, 192)
+PASS gfp.offset in 8..64 :: 20
+PASS gfp.size in {4,8} :: 4
+PASS match_bits == 21 :: 21
+PASS node_offset in 0x40..0x400 :: 0x78
+PASS object_size in 16..4096 :: 264
+PASS trigger core_state/killable :: core_state
+PASS trigger expected core_state :: core_state
+PASS symbol init_groups present :: 0x27c0b08
+PASS symbol init_cred present :: 0x27c0a60
+PASS symbol root_task_group present :: 0x29a4040
+PASS symbol selinux_state present :: 0x2a53b90
+PASS symbol selinux_blob_sizes present :: 0x22faec0
+PASS symbol init_user_ns present :: 0x27bf678
+PASS symbol empty_zero_page present :: 0x299f000
+PASS symbol security_hook_heads present :: 0x22fa828
+PASS symbol init_task present :: 0x27abe80
+PASS symbol nf_logger present :: 0x27a1340
+PASS symbol boot_id present :: 0x2a72bbd
+PASS symbol panic_on_warn present :: 0x2799dc0
+PASS symbol root_user present :: 0x27bf5e0
+PASS symbol kptr_restrict present (vivo guard-neutralising) :: 0x279cde8
+PASS kptr_restrict non-zero :: 0x279cde8
+PASS symbol init_groups offset matches kallsyms :: profile=0x27c0b08 kallsyms=0x27c0b08
+PASS symbol init_cred offset matches kallsyms :: profile=0x27c0a60 kallsyms=0x27c0a60
+PASS symbol root_task_group offset matches kallsyms :: profile=0x29a4040 kallsyms=0x29a4040
+PASS symbol selinux_state offset matches kallsyms :: profile=0x2a53b90 kallsyms=0x2a53b90
+PASS symbol selinux_blob_sizes offset matches kallsyms :: profile=0x22faec0 kallsyms=0x22faec0
+PASS symbol init_user_ns offset matches kallsyms :: profile=0x27bf678 kallsyms=0x27bf678
+PASS symbol empty_zero_page offset matches kallsyms :: profile=0x299f000 kallsyms=0x299f000
+PASS symbol security_hook_heads offset matches kallsyms :: profile=0x22fa828 kallsyms=0x22fa828
+PASS symbol init_task offset matches kallsyms :: profile=0x27abe80 kallsyms=0x27abe80
+PASS symbol nf_logger offset matches kallsyms :: profile=0x27a1340 kallsyms=0x27a1340
+PASS symbol boot_id offset matches kallsyms :: profile=0x2a72bbd kallsyms=0x2a72bbd
+PASS symbol panic_on_warn offset matches kallsyms :: profile=0x2799dc0 kallsyms=0x2799dc0
+PASS symbol root_user offset matches kallsyms :: profile=0x27bf5e0 kallsyms=0x27bf5e0
+PASS symbol kptr_restrict offset matches kallsyms :: profile=0x279cde8 kallsyms=0x279cde8
+PASS Image kptr_restrict u32 == 0
+PASS Image panic_on_warn u32 == 0
+PASS Image selinux_blob_sizes[0] (cred) == 24 :: [24, 16, 40, 8, 4, 0, 0, 0]
+PASS Image selinux_blob_sizes matches expected [24,16,40,8,4,0,0,0] :: [24, 16, 40, 8, 4, 0, 0, 0]
+SUMMARY PASS=46 FAIL=0 WARN=0

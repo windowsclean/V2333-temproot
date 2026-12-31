@@ -1,0 +1,35 @@
+# c414f26a host ghostlock-extract sha256: 5638df479a863aca1b54a9f0c2392f69aedf917df3ebf2e95f2d730ca0d3e7c1
+# profile sha256: 527999db4df5b8e570c25c1de5ff02c48ad7fbfec598b49f8b7052d5590d741c
+=== flags: [] ===
+{
+  "valid": true,
+  "errors": [],
+  "pipeline_order": [
+    "timer"
+  ],
+  "requires_w1": false,
+  "timer_supported": true
+}
+rc=0
+=== flags: [--vivo] ===
+{
+  "valid": true,
+  "errors": [],
+  "pipeline_order": [
+    "timer"
+  ],
+  "requires_w1": false,
+  "timer_supported": true
+}
+rc=0
+=== flags: [--vivo --soc-family mtk] ===
+{
+  "valid": true,
+  "errors": [],
+  "pipeline_order": [
+    "timer"
+  ],
+  "requires_w1": false,
+  "timer_supported": true
+}
+rc=0
