@@ -8,12 +8,13 @@
 > `6a37d0c` and retired in `c414f26a`, and is re-added here with one added symbol
 > offset (`kernel.symbols.kptr_restrict`).
 >
-> **User-reported root note (unverified, unattributed):** on 2026-12-31 (~15:45 UTC)
-> a user reported `"Vivo y18 worked root"`. No tool identity, Sesame run log/export,
-> root-manager identity, `su` output, or SELinux state was supplied, so it is **not
-> established** that this APK or profile produced root. (`timer_test` probe mode is
-> read-only and does not root a device.) Treat all root claims as unproven until
-> reproducible logs and `su -c 'id; getenforce; uname -r'` evidence exist.
+> **User-reported root note (user-reported, not independently verified):** on
+> 2026-12-31 (~15:45 UTC) a user reported `"Vivo y18 worked root"` and stated they ran
+> this APK. No Sesame run log/export, root-manager identity, `su` output, or SELinux
+> state was supplied, so this is recorded as a **user-reported success** without
+> independent log proof. (`timer_test` probe mode is read-only and does not root a
+> device.) Reproducible logs and `su -c 'id; getenforce; uname -r'` evidence are still
+> wanted to confirm it as verified.
 >
 > **Artifact identity**
 > - Release asset: `Sesame-V2333-c414f26a-draft.apk` (also in this repo at

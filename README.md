@@ -14,10 +14,12 @@ on exact kernel **`5.10.246-android12-9-00032-gc8d19ae79d9f-ab15925918`**, based
 >   sharing the kernel string ([issue #10](https://github.com/Haoyu-UT/sesame-root/issues/10):
 >   1 `exit code=0` success, 2 `exit code=4` `core_ctl` failures). **V2333 is MediaTek MT6768**
 >   and uses vivo `vr.ko` (experimental in Sesame).
-> - **Root status: user-reported and unverified.** A user reported `"Vivo y18 worked root"`
->   (~2026-12-31 15:45 UTC). Tool identity, launch path, root manager, logs, and `su` output
->   were not provided, so it is **unknown** whether this APK/profile was involved. `timer_test`
->   probe mode is read-only and cannot root a phone.
+> - **Root status: user-reported success with this APK — not independently verified.**
+>   A user reported `"Vivo y18 worked root"` (~2026-12-31 15:45 UTC) and later stated that
+>   they ran this APK and obtained root. It is recorded as a **user-reported success**, not
+>   an independently confirmed result — no run log, exported report `.zip`, root-manager
+>   details, or `su` output has been provided. `timer_test` probe mode is read-only and
+>   cannot root a phone.
 
 ## Prebuilt APK (debug-signed)
 

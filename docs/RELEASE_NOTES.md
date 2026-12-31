@@ -8,9 +8,10 @@ Sesame APK for **vivo Y18 (`V2333`)** on exact kernel
 Based on `Haoyu-UT/sesame-root` commit `c414f26a3f6398254908017a00865b81e52c680d` (Apache-2.0).
 This is **not** an official upstream Sesame release.
 
-> **Root status: user-reported and unverified, NOT confirmed caused by this APK.**
-> A user reported `"Vivo y18 worked root"` on 2026-12-31 (~15:45 UTC), but supplied no
-> tool identity, logs, manager info, or `su` proof. We never ran this APK on a phone.
+> **Root status: user-reported success with this APK — not independently verified.**
+> A user reported `"Vivo y18 worked root"` on 2026-12-31 (~15:45 UTC) and stated they ran
+> this APK and obtained root. No run log, exported report `.zip`, manager info, or `su`
+> proof was supplied; the author never ran this APK on a phone.
 
 ## Assets
 

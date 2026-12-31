@@ -127,9 +127,9 @@ inspection, and `cmp` / SHA-256 of extracted assets and `lib/` entries:
   - **No KernelSU-family manager installed**, no root (`persist.sys.is_root=0`).
   - AEE crash history present: `persist.vendor.aeev.last.boot.reason=shutdown,userrequested`,
     `db.count=4`, `fatal_db.count=4`.
-- Later on 2026-12-31 (~15:45 UTC), the user reported **`Vivo y18 worked root`**.
-  **Unverified and unattributed:** we do not know which tool/chain ran, whether it used
-  this APK or profile, which root manager (if any) is installed, or current SELinux
-  state. No Sesame `Export report` zip, `work/execute.log`, or
-  `su -c 'id; getenforce; uname -r'` output has been provided. Do not cite this draft as
-  having achieved confirmed root on V2333.
+- Later on 2026-12-31 (~15:45 UTC), the user reported **`Vivo y18 worked root`** and
+  stated they ran this APK and obtained root. **Recorded as a user-reported success,
+  not independently verified:** no Sesame `Export report` zip, `work/execute.log`,
+  root-manager details, or `su -c 'id; getenforce; uname -r'` output has been provided,
+  and current SELinux/module state is unmeasured. Treat this as a user report, not
+  independently confirmed root evidence.
